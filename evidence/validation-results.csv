@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"HTTP 200, total 53356.14","HTTP 200, total 53356.14",PASS,evidence/validation_log.md case 1
+T02,Missing or empty input,CSV has no valid data rows,CSV has no valid data rows,PASS,synthetic header-only CSV
+T03,Constraint violation,1 valid; rejected: quantity must be a positive whole number,1 valid; rejected: quantity must be a positive whole number,PASS,synthetic CSV with quantity -1

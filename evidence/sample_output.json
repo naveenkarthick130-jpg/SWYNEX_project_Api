@@ -1,0 +1,39 @@
+{
+  "customers": [
+    {
+      "customer_code": "Customer Code 1",
+      "invoice_count": 32,
+      "subtotal": "47906.00",
+      "tax": "5450.14",
+      "total": "53356.14"
+    },
+    {
+      "customer_code": "Customer Code 2",
+      "invoice_count": 32,
+      "subtotal": "59406.00",
+      "tax": "6056.93",
+      "total": "65462.93"
+    },
+    {
+      "customer_code": "Customer Code 3",
+      "invoice_count": 32,
+      "subtotal": "56764.00",
+      "tax": "4918.99",
+      "total": "61682.99"
+    },
+    {
+      "customer_code": "Customer Code 4",
+      "invoice_count": 32,
+      "subtotal": "43976.00",
+      "tax": "3942.89",
+      "total": "47918.89"
+    },
+    {
+      "customer_code": "Customer Code 5",
+      "invoice_count": 32,
+      "subtotal": "50767.00",
+      "tax": "5224.61",
+      "total": "55991.61"
+    }
+  ]
+}
